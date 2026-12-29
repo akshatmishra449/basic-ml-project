@@ -28,6 +28,12 @@ Small, self-contained Python scripts for practising NumPy basics and core machin
 | `kmeans_student_marks_clustering.py` | K-Means on student marks |
 | `kmeans_heart_dataset_clustering.py` | K-Means on a heart-disease dataset |
 
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ## Setup
 
 ```bash
