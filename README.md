@@ -19,7 +19,7 @@ Small, self-contained Python scripts for practising NumPy basics and core machin
 | `linear_regression_study_hours_prediction.py` | Predict marks from study hours |
 | `linear_regression_temperature_plot.py` | Linear regression with a Matplotlib plot |
 | `polynomial_interaction_regression.py` | Polynomial and interaction features |
-| `Encoder.py` | One-hot encoding categorical features for house-price regression (snippet) |
+| `Encoder.py` | One-hot encoding categorical features for house-price regression, on synthetic data |
 
 ### Classification and clustering
 | Script | Topic |
