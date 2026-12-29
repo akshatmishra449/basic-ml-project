@@ -1,9 +1,13 @@
+import argparse
+
 import pandas as pd
 from sklearn.cluster import KMeans
 
-path = r"/content/heart.csv"
+parser = argparse.ArgumentParser(description="Cluster patients by resting blood pressure.")
+parser.add_argument("path", nargs="?", default="heart.csv", help="path to the heart dataset CSV")
+args = parser.parse_args()
 
-df = pd.read_csv(path)
+df = pd.read_csv(args.path)
 
 X = df[['trestbps']]
 

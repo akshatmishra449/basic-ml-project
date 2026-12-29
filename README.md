@@ -35,4 +35,8 @@ pip install -r requirements.txt
 python linear_regression_study_hours_prediction.py
 ```
 
-`kmeans_heart_dataset_clustering.py` reads `/content/heart.csv` (a Google Colab path); change it to point at your local copy of the dataset.
+`kmeans_heart_dataset_clustering.py` needs a heart-disease CSV with a `trestbps` column. Pass its path, or place it here as `heart.csv`:
+
+```bash
+python kmeans_heart_dataset_clustering.py path/to/heart.csv
+```
